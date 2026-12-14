@@ -29,8 +29,10 @@ private List<SinhVien> list = new ArrayList<>();
                 sv.setDiemTrungBinh(svMoi.getDiemTrungBinh());
                 sv.setKyHoc(svMoi.getKyHoc());
                 sv.setTenSV(svMoi.getTenSV());
+                sv.setTuoi(svMoi.getTuoi());
+                return true;
             }
         }
-        throw  new IllegalArgumentException(" ko HL");
+        return false;
     }
 }
