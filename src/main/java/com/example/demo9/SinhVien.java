@@ -1,6 +1,9 @@
 package com.example.demo9;
 
-public class SinhVien {
+public class
+
+
+SinhVien {
     private String maSV;
     private String tenSV;
     private int tuoi;
