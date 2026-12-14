@@ -25,6 +25,6 @@ jobs:
           distribution: 'temurin'
           cache: maven
 
-      # Bước 3: Chạy lệnh build và thực thi toàn bộ Unit Test bằng Maven
+      # Bước 3: Chạy lệnh build và thực thi Unit Test (không bao gồm Selenium)
       - name: Build and Test with Maven
         run: mvn -B test
