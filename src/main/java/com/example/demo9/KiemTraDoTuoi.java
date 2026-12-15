@@ -13,8 +13,4 @@ KiemTraDoTuoi {
     return true;
     }
 
-
-
-
-
 }
